@@ -67,3 +67,6 @@ Random seeds are fixed wherever applicable.
 ## AI Assistance
 
 AI tools were used for learning and debugging. The student is responsible for reviewing and understanding the implementation and results.
+
+## Reproducibility note
+Run the commands above from the project root. The generated figures and report are saved in the `figures/` and `report/` folders.
